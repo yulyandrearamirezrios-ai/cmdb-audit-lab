@@ -1,0 +1,6 @@
+asset_id,result,registry_hostname,observed_hostname,registry_rows,observed_rows,next_step
+LAB-01,match,DEMO-A,demo-a,1,1,
+LAB-02,hostname_difference,DEMO-B,DEMO-B2,1,1,Verify the device name before correcting either inventory.
+LAB-03,registry_only,DEMO-C,,1,0,Check whether the device was omitted from the observed inventory.
+LAB-04,observed_only,,DEMO-D,0,1,Check whether the device is missing from the registry.
+LAB-05,duplicate_id,DEMO-E,DEMO-X | DEMO-Y,1,2,Resolve duplicate IDs before comparing hostnames.
